@@ -1,0 +1,12 @@
+# Build outputs
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+# IDE
+.metadata/
+.settings/
+# OS
+.DS_Store

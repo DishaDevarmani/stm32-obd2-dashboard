@@ -1,0 +1,9 @@
+name: Firmware build check
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Firmware CI will be added once the CubeIDE project is committed.
+      - run: echo "Firmware not yet committed - docs-only stage"
